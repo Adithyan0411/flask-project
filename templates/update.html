@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update User</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Update User</h1>
+
+        <form method="POST">
+            <label>Username:</label><br>
+            <input type="text" name="username" value="{{ user[1] }}"><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email" value="{{ user[2] }}"><br>
+
+            <button type="submit">Update</button>
+        </form>
+
+        <br>
+        <a href="/users">Back to Users</a>
+    </div>
+</body>
+</html>
